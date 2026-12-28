@@ -32,7 +32,7 @@
         pkgs = nixpkgs.legacyPackages.${system};
         linehash = pkgs.rustPlatform.buildRustPackage {
           pname = "linehash";
-          version = "0.1.0-21c43c9";
+          version = "0.1.0-b6cbdf1";
           src = linehash-src;
           cargoLock = {
             lockFile = "${linehash-src}/Cargo.lock";

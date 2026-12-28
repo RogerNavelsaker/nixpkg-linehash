@@ -21,11 +21,11 @@
     "linehash-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1795706083,
-        "narHash": "sha256-hb1Aa/MA+ewTVd71recItnpYnlOLn6VgaoWiXM6tzQw=",
+        "lastModified": 1798329283,
+        "narHash": "sha256-5/nAyyogjyex0tp6iZaYLFv2cCnCaH4oJsJ3QnxQnWI=",
         "owner": "RogerNavelsaker",
         "repo": "linehash",
-        "rev": "21c43c97d3974e0155372fc6bda96e6c172b738f",
+        "rev": "b6cbdf1b619bd6763979277150889ce85d469a59",
         "type": "github"
       },
       "original": {
@@ -36,11 +36,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1798133650,
-        "narHash": "sha256-2rvXFYkA23euPm2t5DRYd3QPDFRqZ29gRciOCJCUpuU=",
+        "lastModified": 1798271609,
+        "narHash": "sha256-RyqXT19cGiIB62mtaHsO+FqelbvC+LbF0q211xQyCxY=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "cdaea047fcab9e534ffff5011e32872ec500665d",
+        "rev": "08188e72276848880a783b2a36619fe3766f3173",
         "type": "github"
       },
       "original": {
